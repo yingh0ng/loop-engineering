@@ -4,12 +4,18 @@
 src/
 ├── main/java/com/loop/
 │   ├── pom.xml
-│   └── StringUtils.java
-└── test/java/com/loop/
-    └── StringUtilsTest.java
+│   ├── StringUtils.java
+│   ├── ConfigLoadException.java
+│   └── ConfigLoader.java
+├── test/java/com/loop/
+│   ├── StringUtilsTest.java
+│   └── ConfigLoaderTest.java
+└── test/resources/
+    └── test-config.properties
 
 已完成：
 - [x] Task 1：创建 StringUtils 工具类，实现 reverse、isPalindrome、countVowels 三个方法，含 20 个 JUnit 测试用例全部通过
+- [x] Task 2：创建 ConfigLoader 配置加载器，支持从 properties 文件读取 key=value 配置、缺失默认值处理、类型安全转换（String/Integer/Boolean），含 34 个 JUnit 测试用例全部通过
 
 进行中：
 （尚无）

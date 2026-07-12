@@ -8,7 +8,7 @@
 - 实现 `countVowels(String)` 方法
 - 每个方法都要有 JUnit 测试
 
-### [ ] Task 2：创建一个配置加载器 ConfigLoader
+### [x] Task 2：创建一个配置加载器 ConfigLoader
 - 从 properties 文件读取配置
 - 支持 key=value 格式
 - 处理缺失配置的默认值
