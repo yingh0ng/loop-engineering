@@ -1,0 +1,15 @@
+# Progress: loop-engineering 概念验证
+# 格式：[ ] = 待办, [x] = 已完成
+
+src/
+├── main/java/com/loop/
+│   ├── pom.xml
+│   └── StringUtils.java
+└── test/java/com/loop/
+    └── StringUtilsTest.java
+
+已完成：
+- [x] Task 1：创建 StringUtils 工具类，实现 reverse、isPalindrome、countVowels 三个方法，含 20 个 JUnit 测试用例全部通过
+
+进行中：
+（尚无）
