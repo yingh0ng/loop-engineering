@@ -14,7 +14,7 @@
 - 处理缺失配置的默认值
 - 单元测试覆盖
 
-### [ ] Task 3：实现一个简单的请求计数器 RequestCounter
+### [x] Task 3：实现一个简单的请求计数器 RequestCounter
 - 支持 increment() 和 getCount()
 - 支持 reset()
 - 线程安全
