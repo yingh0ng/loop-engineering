@@ -29,8 +29,8 @@ cd "$TARGET_DIR"
 TARGET_DIR="$(pwd)"
 
 # ---- 配置 ----
-PRD="$TARGET_DIR/test/simplejava/PRD.md"
-PROGRESS="$TARGET_DIR/test/simplejava/progress.txt"
+PRD="$TARGET_DIR/PRD.md"
+PROGRESS="$TARGET_DIR/progress.txt"
 
 # ---- 前置检查 ----
 if [ ! -f "$PRD" ]; then
@@ -63,7 +63,7 @@ echo "📋 现有文件："
 git status --short 2>/dev/null || echo "   （无改动）"
 echo ""
 
-echo "📖 任务列表（摘自 test/simplejava/PRD.md）："
+echo "📖 任务列表（摘自 PRD.md）："
 grep "^### \[.\]" "$PRD" 2>/dev/null || echo "   （无待办任务）"
 echo ""
 
@@ -77,13 +77,13 @@ echo ""
 claude --permission-mode acceptEdits \
     "请依次执行以下步骤，只做一件事：
 
-1. 读取 @test/simplejava/PRD.md，理解当前的需求列表。
-2. 读取 @test/simplejava/progress.txt，了解已经完成了哪些工作。
-3. 找到 test/simplejava/PRD.md 中第一个标记为 [ ] 未完成的 Task。
+1. 读取 @PRD.md，理解当前的需求列表。
+2. 读取 @progress.txt，了解已经完成了哪些工作。
+3. 找到 @PRD.md 中第一个标记为 [ ] 未完成的 Task。
 4. 实现该 Task 中描述的功能。
 5. 提交改动到 git（使用 'Task N：任务描述' 格式作为提交信息）。
 6. 更新 progress.txt，记录刚刚完成的工作。
-7. 把 test/simplejava/PRD.md 中对应的 [ ] 改为 [x]。
+7. 把 PRD.md 中对应的 [ ] 改为 [x]。
 
 ⚠️ 重要纪律：
 - 只做一个 Task！不要一次性做多个 Task

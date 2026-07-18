@@ -41,8 +41,8 @@ cd "$TARGET_DIR"
 TARGET_DIR="$(pwd)"
 
 # ---- 配置 ----
-PRD="$TARGET_DIR/test/simplejava/PRD.md"
-PROGRESS="$TARGET_DIR/test/simplejava/progress.txt"
+PRD="$TARGET_DIR/PRD.md"
+PROGRESS="$TARGET_DIR/progress.txt"
 CLAUDE_BIN="claude"
 
 # ---- 颜色输出 ----
@@ -114,14 +114,14 @@ for ((i=1; i<=MAX_ITERATIONS; i++)); do
     # 执行一次 Claude 循环（print mode）
     result=$("$CLAUDE_BIN" --permission-mode acceptEdits -p "@PRD.md @progress.txt
 
-1. 读取 @test/simplejava/PRD.md，理解所有任务需求。
-2. 读取 @test/simplejava/progress.txt，了解当前完成进度。
-3. 找到 test/simplejava/PRD.md 中第一个标记为 [ ] 未完成的 Task。
+1. 读取 @PRD.md，理解所有任务需求。
+2. 读取 @progress.txt，了解当前完成进度。
+3. 找到 PRD.md 中第一个标记为 [ ] 未完成的 Task。
 4. 实现该 Task 中描述的所有功能。
 5. 确保有完整的单元测试覆盖。
 6. 运行 mvn test 确保所有测试通过。
 7. 更新 progress.txt，记录本次完成的工作。
-8. 把 test/simplejava/PRD.md 中对应的 [ ] 改为 [x]。
+8. 把 PRD.md 中对应的 [ ] 改为 [x]。
 9. 提交改动到 git（使用「Task N：任务描述」格式）。
 
 ⚠️ 重要纪律：
