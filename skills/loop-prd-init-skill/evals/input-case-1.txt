@@ -1,0 +1,9 @@
+# 黄金样例 G1 输入 — 场景一（纯文字描述）
+
+调用：
+    /loop-prd-init-skill test/eval-case-1 实现一个用户登录与 JWT 权限校验模块
+
+期望产出目录：test/eval-case-1/
+- PRD.md：3~8 个 `### [ ] Task N：` 中文 Task，技术类含「- 单元测试覆盖」
+- progress.txt：两段「（尚无）」，无 [x]
+- 文件直接在 test/eval-case-1/ 下，不建 test/simplejava/ 子目录

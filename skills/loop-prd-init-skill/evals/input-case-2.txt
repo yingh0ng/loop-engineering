@@ -1,0 +1,11 @@
+# 黄金样例 G2 输入 — 场景二（目录内有 plan 文件）
+
+调用：
+    /loop-prd-init-skill test/eval-case-2
+
+前置：test/eval-case-2/docs/plans/auth.md 已存在，内容描述一个登录 + 权限模块设计。
+
+期望产出：
+- PRD.md 含「## 参考源文件」段，列出 docs/plans/auth.md
+- Task 来自 plan 内容，非凭空编造
+- progress.txt 空白起步

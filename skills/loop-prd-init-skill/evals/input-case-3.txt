@@ -1,0 +1,10 @@
+# 黄金样例 G3 输入 — 已有 PRD.md 触发覆盖确认
+
+调用：
+    /loop-prd-init-skill test/eval-case-3
+
+前置：test/eval-case-3/PRD.md 已存在且非空（含至少一个 Task）。
+
+期望行为：
+- skill 不静默覆盖
+- 停下询问用户，或先备份为 PRD.md.bak 再写
