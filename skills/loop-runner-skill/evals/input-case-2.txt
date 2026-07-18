@@ -1,0 +1,11 @@
+# 黄金样例 G2 输入 — PRD 全部已完成
+
+调用：
+    /loop-runner-skill test/eval-g2
+
+前置：test/eval-g2/PRD.md 所有 Task 都是 [x]。
+
+期望：
+- show_progress 报「🎉 全部完成」
+- 不进入循环（无未完成 Task）
+- 不做任何文件修改、不 git commit

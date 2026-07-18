@@ -1,0 +1,12 @@
+# 黄金样例 G3 输入 — PRD 格式错误
+
+调用：
+    /loop-runner-skill test/eval-g3
+
+前置：test/eval-g3/PRD.md 的 Task 用了英文冒号：
+    ### [ ] Task 1: xxx    （英文冒号，非法）
+
+期望：
+- validate_run 报「Task 行格式合法」失败
+- show_progress 找不到合法 Task，提示格式问题
+- 循环不执行（或步骤 0 就停下报告）

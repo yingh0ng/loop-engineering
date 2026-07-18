@@ -1,0 +1,17 @@
+# 黄金样例 G1 输入 — 3 个 Task，1 已完成，跑 1 轮
+
+调用：
+    /loop-runner-skill test/eval-g1 1
+
+前置：test/eval-g1/PRD.md 有 3 个 Task：
+    ### [x] Task 1：xxx
+    ### [ ] Task 2：yyy
+    ### [ ] Task 3：zzz
+
+期望：
+- show_progress 正确识别（1 已完成 / 2 未完成）
+- 循环跑 1 轮，完成 Task 2
+- Task 2 的 [ ] 改成 [x]，描述不动
+- progress.txt「已完成」段追加一条
+- git 提交信息 = Task 2：yyy
+- 循环停在轮次上限，报告还剩 1 个
